@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hannah Verdonk — Bioinformatics</title>
+  <meta name="description" content="Personal academic website of Hannah Verdonk, PhD in Bioinformatics." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=IBM+Plex+Serif:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <nav id="nav" aria-label="Main navigation">
+      <div class="nav-inner">
+        <a href="#about" class="nav-name">Hannah Verdonk</a>
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="nav-links" role="list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" aria-labelledby="about-heading">
+      <div class="section-inner about-grid">
+        <div class="about-text">
+          <h1 id="about-heading">Hannah Verdonk</h1>
+          <p class="title-line">PhD &middot; Bioinformatics</p>
+
+          <!-- UPDATE: Replace with your bio. A paragraph or two works well. -->
+          <div class="bio">
+            <p>
+              I’m a computational biologist interested in how evolutionary processes shape 
+              genomes and how we can use large-scale biological data to better understand them. 
+              My work sits at the intersection of bioinformatics, evolutionary biology, and 
+              software development, combining statistical modeling with practical computational 
+              tools to answer questions that would be difficult to tackle by hand.
+            </p>
+            <p>
+              I recently completed my PhD in Bioinformatics at Temple University, where I worked with 
+              Dr. Sergei Pond on developing new evolutionary models for genomic data. While my training 
+              has been rooted in evolutionary genomics, I’m increasingly interested in 
+              applying computational methods to immunology and single-cell biology. I’m particularly 
+              fascinated by how populations of cells evolve, adapt, and diversify, and by the 
+              opportunities that modern single-cell technologies provide to study these processes 
+              at unprecedented resolution.
+            </p>
+            <p>
+              Before Temple, I earned a Bachelor’s degree in Molecular and Cell Biology from the University 
+              of California, Berkeley. Outside of work, I enjoy traveling, exploring new cities, playing 
+              board games, and finding excuses to dive into new technical projects.
+            </p>
+          </div>
+
+          <!-- UPDATE: Replace href="#" with your actual profile URLs. Remove links you don't use. -->
+          <nav class="social-row" aria-label="Social and professional profiles">
+            <a href="https://github.com/hverdonk" class="btn-social" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+            </a>
+            <a href="https://orcid.org/0000-0003-1967-4403" class="btn-social" id="link-orcid" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-orcid" aria-hidden="true"></i> ORCID
+            </a>
+            <a href="https://www.linkedin.com/in/hannahverdonk" class="btn-social" id="link-linkedin" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn
+            </a>
+            <a href="https://bsky.app/profile/hverdonk.bsky.social" class="btn-social" id="link-bluesky" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-bluesky" aria-hidden="true"></i> Bluesky
+            </a>
+            <a href="https://x.com/hannahverdonk" class="btn-social" id="link-twitter" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-x-twitter" aria-hidden="true"></i> Twitter
+            </a>
+          </nav>
+        </div>
+
+        <div class="about-photo">
+          <!--
+            UPDATE: To add a headshot, replace the div below with:
+              <img src="photo.jpg" alt="Hannah Verdonk" />
+            Place your photo file in this same directory.
+            Remove the photo-placeholder div entirely once you have a photo.
+          -->
+          <img src="profile_pic_corrected.png" alt="Hannah Verdonk" />
+            <i class="fa-regular fa-user fa-2x"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" aria-labelledby="skills-heading">
+      <div class="section-inner">
+        <h2 id="skills-heading">Skills</h2>
+        <!-- UPDATE: Edit these to reflect your actual skills. -->
+        <ul class="research-list" role="list">
+          <li>Computational Biology & Genomics</li>
+          <li>Scientific Software Development</li>
+          <li>Statistical Modeling & Data Analysis</li>
+          <li>High-Performance & Scalable Computing</li>
+          <li>AI & Machine Learning Applications</li>
+          <li>Scientific Communication & Collaboration</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" aria-labelledby="projects-heading">
+      <div class="section-inner">
+        <h2 id="projects-heading">Projects</h2>
+        <p class="section-desc">
+          Selected repositories from
+          <a href="https://github.com/hverdonk" target="_blank" rel="noopener noreferrer">GitHub</a>.
+          Contributed repositories are marked separately from repositories I own.
+        </p>
+        <div id="repos-grid" class="repos-grid" aria-live="polite" aria-label="GitHub repositories">
+          <p class="state-msg">Loading repositories&hellip;</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PUBLICATIONS ===== -->
+    <section id="publications" aria-labelledby="publications-heading">
+      <div class="section-inner">
+        <h2 id="publications-heading">Publications</h2>
+        <p class="section-desc">
+          Automatically pulled from public works on
+          <a href="https://orcid.org/0000-0003-1967-4403" id="link-orcid-pubs" target="_blank" rel="noopener noreferrer">ORCID</a>.
+        </p>
+        <ul id="pubs-list" class="pubs-list" aria-live="polite" role="list">
+          <!-- Rendered by script.js from the public ORCID works API -->
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="section-inner">
+        <h2 id="contact-heading">Contact</h2>
+        <!-- UPDATE: Replace href="#" and handle text for each link below. -->
+        <div class="contact-grid">
+          <a href="https://github.com/hverdonk" class="contact-card" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-github fa-lg contact-icon" aria-hidden="true"></i>
+            <span class="contact-label">GitHub</span>
+            <span class="contact-handle">@hverdonk</span>
+          </a>
+          <a href="https://orcid.org/0000-0003-1967-4403" class="contact-card" id="card-orcid" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-orcid fa-lg contact-icon" aria-hidden="true"></i>
+            <span class="contact-label">ORCID</span>
+            <span class="contact-handle">0000-0003-1967-4403</span>
+          </a>
+          <a href="https://www.linkedin.com/in/hannahverdonk" class="contact-card" id="card-linkedin" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-linkedin fa-lg contact-icon" aria-hidden="true"></i>
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-handle">hannahverdonk</span>
+          </a>
+          <a href="https://bsky.app/profile/hverdonk.bsky.social" class="contact-card" id="card-bluesky" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-bluesky fa-lg contact-icon" aria-hidden="true"></i>
+            <span class="contact-label">Bluesky</span>
+            <span class="contact-handle">@hverdonk.bsky.social</span>
+          </a>
+          <a href="https://x.com/hannahverdonk" class="contact-card" id="card-twitter" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-x-twitter fa-lg contact-icon" aria-hidden="true"></i>
+            <span class="contact-label">Twitter / X</span>
+            <span class="contact-handle">@hannahverdonk</span>
+          </a>
+          <!--
+            Optional email card — uncomment and fill in your address:
+            <a href="mailto:you@university.edu" class="contact-card">
+              <i class="fa-solid fa-envelope fa-lg contact-icon" aria-hidden="true"></i>
+              <span class="contact-label">Email</span>
+              <span class="contact-handle">you@university.edu</span>
+            </a>
+          -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>
+      Hannah Verdonk &middot;
+      <a href="https://github.com/hverdonk" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
